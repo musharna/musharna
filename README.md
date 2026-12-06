@@ -24,7 +24,7 @@ To try one: `uvx plant-genomics-mcp` starts a server, and each repo's README has
 - **[llm-panel](https://github.com/musharna/llm-panel)** [![PyPI](https://img.shields.io/pypi/v/llm-panel)](https://pypi.org/project/llm-panel/) — send one question to several LLMs, see all the answers, then let them rebut each other anonymously.
 - **[jobd](https://github.com/musharna/jobd)** [![PyPI](https://img.shields.io/pypi/v/jobd)](https://pypi.org/project/jobd/) — a job broker for your own machines: one FastAPI + SQLite service plus a worker on each host. Routes by GPU/tool tags and exposes the queue over MCP.
 
-Archived in December 2026 after head-to-head tests found no edge over current models or a better tool: [breedsim-mcp](https://github.com/musharna/breedsim-mcp), [ghostcite](https://github.com/musharna/ghostcite) (use [paper-preflight](https://github.com/amos689/paper-preflight)), [heavy-run](https://github.com/musharna/heavy-run), [claude-skills](https://github.com/musharna/claude-skills).
+Archived in December 2026, each README says why: [breedsim-mcp](https://github.com/musharna/breedsim-mcp), [ghostcite](https://github.com/musharna/ghostcite) (use [paper-preflight](https://github.com/amos689/paper-preflight)), [heavy-run](https://github.com/musharna/heavy-run), [claude-skills](https://github.com/musharna/claude-skills).
 
 #### 📫 Find me
 
