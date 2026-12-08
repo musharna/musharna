@@ -7,7 +7,6 @@ PhD student in Genetics, Bioinformatics & Computational Biology at Virginia Tech
 - **PhD:** auxin / ARF genomics and RNA-seq differential expression.
 - **[orchid-clip](https://github.com/musharna/orchid-clip)**: BioCLIP 2 fine-tuned for orchid identification. [Demo](https://huggingface.co/spaces/musharna/orchid-genus-id) · [Write-up](https://musharna.github.io/projects/OrchidCLIP/)
 - **[orchid-hybrid-visualizer](https://github.com/musharna/orchid-hybrid-visualizer)**: predicted appearances of 27 _Cattleya_ hybrids from their parents. [Demo](https://huggingface.co/spaces/musharna/orchid-hybrid-visualizer)
-- **[taxon3d](https://github.com/musharna/taxon3d)**: blind benchmark of AI-generated 3D organisms against reference photos.
 - **Undergrad** (Case lab, Kent State): leaf measurements and silhouettes from _Lobelia_ herbarium specimens. [Write-up](https://musharna.github.io/projects/LobeliaSilhouettes/)
 
 #### 🛠 Tools
